@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979816458985",
+    "restype": "watchface",
+    "name": "小鸟·挤挤时间",
+    "description": "小鸟平时会眨眼。捏住肚子，它就张开嘴，把时间一口吐出来。\n\n## 怎么读时间\n在 1.5 秒内连续轻点肚子下半部 3 次。等浅绿色爱心出现，再按住同一位置。嘴里的上排数字是小时，下排是分钟，按 24 小时制显示。松手后嘴巴收回，爱心还在时可以再次按住读时。息屏只显示时分。\n\n## 怎么换表盘\n爱心亮起时，长按用于看时间。要更换表盘，请松手后约 15 秒不碰屏幕，等爱心完全消失，再长按屏幕。\n\n## 版权声明\n本表盘是以多邻国（Duolingo）的猫头鹰 Duo 为灵感的个人二次创作，尚未取得相关角色的商业使用授权。角色、作品及商标的权利归各自权利人所有。所用素材及相关 IP 与 AstroBox 和小米无关。",
+    "preview": [
+      "media/1.png",
+      "media/2.webp",
+      "media/3.png"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/owl.bin",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/owl.bin",
+      "versionCode": 0
+    },
+    "xmb11": {
+      "version": "0.0.0",
+      "file_name": "downloads/owl.bin",
+      "versionCode": 0
+    },
+    "xmb11nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/owl.bin",
+      "versionCode": 0
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
